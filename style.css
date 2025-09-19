@@ -1,0 +1,103 @@
+/*************** Reset *********************/
+@media (width>=500px) {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 10px;
+    border-radius: 8px;
+  }
+
+  img:hover {
+    box-shadow: 0 0 10px 5px rgb(185, 215, 244);
+    transition: alle 1s;
+    transform: scale(1.05);
+    filter: saturate(1.8);
+  }
+
+  .bagel-fat-one-regular {
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  /* HEADER */
+  header {
+    margin: 0;
+
+    font-family: "Bagel Fat One", system-ui;
+
+    letter-spacing: 3px;
+
+    background-color: rgb(255, 255, 255);
+
+    color: rgb(185, 215, 244);
+  }
+  .main-heading {
+    max-width: 800px;
+
+    text-align: center;
+
+    margin: auto;
+  }
+  .main-heading h1 {
+    font-size: 60px;
+  }
+  /* SLUT HEADER */
+
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    margin: 10px;
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 10px;
+  }
+
+  .grid_2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 10px;
+  }
+  .grid_3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    margin: 10px;
+  }
+  .grid_4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin: 10px;
+  }
+  .grid_5 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    margin: 10px;
+  }
+  .grid_6 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 10px;
+  }
+  .grid_7 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin: 10px;
+  }
+}
